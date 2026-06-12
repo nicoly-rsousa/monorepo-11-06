@@ -11,7 +11,7 @@ export const login = (req: Request, res: Response) => {
     const { email, password } = req.body;
 
     // validar se o usuario existe e sua senha
-    if( email === 'teste@usuario.com' && password === 'teste') {
+    if( email === 'nicolyrrh@gmail.com' && password === '123') {
         const userId = 1;
 
         // return res.json({ message: `Esse usuario existe e tem como id ${userId}` })
